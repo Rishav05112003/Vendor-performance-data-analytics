@@ -1,0 +1,25 @@
+# Ignore data files
+data/
+logs/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore database files
+*.db
+
+# Ignore environment files
+.env
+venv/
+.env/
+*.env
+
+# Ignore OS-specific files
+.DS_Store
+inventory.db
