@@ -1,7 +1,6 @@
-// ...existing code...
 # Vendor Performance Data Analytics
 
-Lightweight analytics project that ingests procurement and sales data from a local SQLite database, builds an aggregated vendor-level summary and runs exploratory and vendor-performance analyses to surface procurement insights (top vendors, product profitability, stock turn, unsold capital, order-size pricing effect, and hypothesis tests on margins).
+Big Data analytics project that ingests procurement and sales data from a local SQLite database, builds an aggregated vendor-level summary and runs exploratory and vendor-performance analyses to surface procurement insights (top vendors, product profitability, stock turn, unsold capital, order-size pricing effect, and hypothesis tests on margins).
 
 ## What’s in this repo
 - Notebooks
@@ -67,7 +66,3 @@ Notes: some columns in the notebooks contain typos (e.g., ProftiMargin, StockMar
 - Add unit tests (pytest) for aggregation/metric functions.
 - Build a simple interactive dashboard (Plotly Dash or Streamlit) for procurement users.
 - Implement caching or incremental aggregation for large datasets.
-
-## License & contact
-MIT — maintainers: procurement-analytics@example.com
-// ...existing code...
